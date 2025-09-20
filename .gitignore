@@ -1,0 +1,21 @@
+# Ignora el entorno virtual de Python
+venv/
+
+# Ignora los archivos compilados de Python
+__pycache__/
+
+# Ignora archivos de caché de pytest
+.pytest_cache/
+
+# Ignora los archivos de registro de log
+*.log
+
+# Ignora los archivos de la base de datos de SQLite
+*.sqlite3
+
+# Ignora los archivos de caché del IDE como VS Code
+.vscode/
+
+# Ignora los archivos de entorno
+.env
+.env.*
